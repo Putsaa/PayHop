@@ -11,7 +11,7 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 const siteUrl = (
-  process.env.NEXT_PUBLIC_SITE_URL ?? 'https://payhop.vercel.app'
+  process.env.NEXT_PUBLIC_SITE_URL ?? 'https://pay-hop.vercel.app'
 ).replace(/\/$/, '');
 
 export const metadata: Metadata = {

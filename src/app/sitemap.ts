@@ -3,7 +3,7 @@ import { getActiveCatalog } from '@/lib/catalog';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = (
-    process.env.NEXT_PUBLIC_SITE_URL ?? 'https://payhop.vercel.app'
+    process.env.NEXT_PUBLIC_SITE_URL ?? 'https://pay-hop.vercel.app'
   ).replace(/\/$/, '');
 
   const { providers } = await getActiveCatalog();
